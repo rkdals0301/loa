@@ -10,7 +10,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "test": "playwright test"
+    "test": "playwright test",
+    "check": "npm run lint && npm run build"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
